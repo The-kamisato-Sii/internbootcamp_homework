@@ -1,0 +1,43 @@
+Basic Evaluation Information
+Item,Value
+Evaluation Model,/inspire/hdd/project/multimodal-machine-learning-and-generative-model/public/models/Qwen/Qwen3-VL-2B-Instruct
+Dataset Path,internbootcamp/bootcamps/spider_solitaire/data/spider_vqa/spider_20251206011755_test.jsonl
+Tool Configuration,Default
+Output Path,internbootcamp/bootcamps/spider_solitaire/outputs/inspire-hdd-project-multimodal-machine-learning-and-generative-model-public-models-Qwen-Qwen3-VL-2B-Instruct/eval_results_20251206161822.jsonl
+Max Assistant Turns,
+Max User Turns,
+api_extra_params,{}
+api_extra_headers,{}
+
+Overall Statistics
+Metric,Value
+Total Samples,10
+Successful Samples,0
+Failed Samples,10
+Success Rate,0.00%
+Overall Average Score,0.0000
+
+Data Source Summary Statistics
+Data Source,Total Samples,,Success Count,Failed Count,Success Rate,Average Score,Max Score,Min Score,Avg Assistant Turns,Avg Tool Calls,Avg Interaction Turns,Avg Initial Prompt Tokens,Avg Completion Tokens,Avg Global Sequence Tokens,Avg Cumulative Prompt Tokens,Avg Total Tokens
+bootcamp/SpiderSolitaire,10,,0,10,0.00%,0.0000,0.0000,0.0000,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+
+Generator Detailed Statistics
+Data Source,Generator Name,Sample Count,Success Count,Failed Count,Success Rate,Average Score,Max Score,Min Score,Avg Assistant Turns,Avg Tool Calls,Avg Interaction Turns,Avg Initial Prompt Tokens,Avg Completion Tokens,Avg Cumulative Prompt Tokens,Avg Global Sequence Tokens,Avg Total Tokens
+bootcamp/SpiderSolitaire,basic,10,0,10,0.00%,0.0000,0.0000,0.0000,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+
+Error Type Statistics
+Error Type,Occurrence Count
+Error code: 404 - {'detail': 'Not Found'},10
+
+Detailed Error Information
+Generator Name,Data Source,Sample ID,Error Message
+basic,bootcamp/SpiderSolitaire,Unknown,Error code: 404 - {'detail': 'Not Found'}
+basic,bootcamp/SpiderSolitaire,Unknown,Error code: 404 - {'detail': 'Not Found'}
+basic,bootcamp/SpiderSolitaire,Unknown,Error code: 404 - {'detail': 'Not Found'}
+basic,bootcamp/SpiderSolitaire,Unknown,Error code: 404 - {'detail': 'Not Found'}
+basic,bootcamp/SpiderSolitaire,Unknown,Error code: 404 - {'detail': 'Not Found'}
+basic,bootcamp/SpiderSolitaire,Unknown,Error code: 404 - {'detail': 'Not Found'}
+basic,bootcamp/SpiderSolitaire,Unknown,Error code: 404 - {'detail': 'Not Found'}
+basic,bootcamp/SpiderSolitaire,Unknown,Error code: 404 - {'detail': 'Not Found'}
+basic,bootcamp/SpiderSolitaire,Unknown,Error code: 404 - {'detail': 'Not Found'}
+basic,bootcamp/SpiderSolitaire,Unknown,Error code: 404 - {'detail': 'Not Found'}

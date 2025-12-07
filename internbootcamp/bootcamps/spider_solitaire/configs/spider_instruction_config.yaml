@@ -1,0 +1,16 @@
+instruction_generators:
+  basic:
+    config:
+      num_waste: 10
+      max_random_deals: 3
+      max_random_moves: 3
+    generation_ratio: 1
+
+global_config:
+  class_name: "internbootcamp.bootcamps.spider_solitaire.spider_instruction_generator.SpiderSolitaireInstructionGenerator"
+  enable_random_seed: true
+  default_seed: 123
+  default_split_samples:
+    train: 0
+    test: 3
+  shuffle: true
